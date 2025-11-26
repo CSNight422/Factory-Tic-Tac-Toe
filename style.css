@@ -1,0 +1,9 @@
+.gridHolder{
+    display:grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    color:blue;
+}
+.item0, .item1, .item2, .item3, .item4, .item5, .item6, .item7, .item8{
+    border: 1px solid black;
+} 
